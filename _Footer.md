@@ -1,0 +1,1 @@
+This project is in no way associated with the BeamNG.Drive game, or BeamMP mod. It is a standalone implementation of the multiplayer protocol provided by the BeamMP team, and as such any issues with servers running on NetBeams should be reported here, in the issues, anyone reaching out to the BeamMP team will be directed to this repository to report their problem.
